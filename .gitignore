@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 data/chroma_db/
 data/bm25_index.pkl
+practice/
+*.db
+*.sqlite3
+.vscode/
+.ipynb_checkpoints/
